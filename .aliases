@@ -1,0 +1,52 @@
+# ==============================================================
+# .aliases — Mes raccourcis de commandes personnels
+# Chargé automatiquement par .zshrc et .bashrc
+# ==============================================================
+
+# --- Navigation ---
+alias ..='cd ..'                    # Remonter d'un dossier
+alias ...='cd ../..'                # Remonter de deux dossiers
+alias ....='cd ../../..'            # Remonter de trois dossiers
+alias home='cd ~'                   # Aller au dossier personnel
+
+# --- Lister les fichiers ---
+alias ll='ls -alh'                  # Liste détaillée avec tailles lisibles
+alias la='ls -A'                    # Afficher les fichiers cachés aussi
+alias lf='ls -F'                    # Afficher les types (/ pour dossier, * pour exécutable)
+
+# --- Git (raccourcis) ---
+alias g='git'                       # git en un seul caractère
+alias gs='git status'               # Voir l'état du dépôt
+alias ga='git add'                  # Ajouter des fichiers
+alias gc='git commit -m'            # Créer un commit (ex: gc "mon message")
+alias gp='git push'                 # Pousser les commits
+alias gl='git pull'                 # Récupérer les changements
+alias glog='git log --oneline --graph --all'  # Voir l'historique visuel
+
+# --- Réseau ---
+alias myip='curl https://ipinfo.io/ip'         # Afficher mon IP publique
+alias ping='ping -c 5'             # Ping limité à 5 paquets par défaut
+
+# --- Raccourcis pratiques ---
+alias c='clear'                     # Effacer le terminal
+alias h='history'                   # Voir l'historique des commandes
+alias reload='source ~/.zshrc'      # Recharger la config Zsh sans fermer le terminal
+alias serve='python3 -m http.server 8000'  # Serveur web local rapide
+
+# --- VS Code ---
+alias code.='code .'               # Ouvrir le dossier actuel dans VS Code
+
+# --- Ruby / Rails ---
+alias be='bundle exec'             # Lancer une commande avec Bundler
+alias rs='rails server'            # Lancer le serveur Rails
+alias rc='rails console'           # Ouvrir la console Rails
+alias rdb='rails db:migrate'       # Lancer les migrations
+
+# --- Python ---
+alias py='python3'                 # Python 3 par défaut
+alias pip='pip3'                   # pip pour Python 3
+
+# --- Node.js ---
+alias ni='npm install'             # Installer les dépendances npm
+alias ns='npm start'               # Lancer l'application
+alias nr='npm run'                 # Lancer un script npm

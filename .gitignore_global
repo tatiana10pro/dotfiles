@@ -1,0 +1,35 @@
+# ==============================================================
+# .gitignore_global — Fichiers à toujours ignorer dans tous les projets Git
+# ==============================================================
+
+# --- Système macOS ---
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+
+# --- Éditeurs ---
+*.swp
+*.swo
+*~
+.vscode/
+.idea/
+*.sublime-workspace
+
+# --- Variables d'environnement (JAMAIS commit ces fichiers !) ---
+.env
+.env.local
+.env.*.local
+
+# --- Logs ---
+*.log
+logs/
+
+# --- Dépendances ---
+node_modules/
+vendor/bundle/
+
+# --- Fichiers compilés ---
+*.o
+*.pyc
+__pycache__/

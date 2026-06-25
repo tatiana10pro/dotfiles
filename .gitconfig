@@ -1,0 +1,52 @@
+# ==============================================================
+# .gitconfig — Configuration personnelle de Git
+# Remplace les valeurs entre < > par tes propres informations
+# ==============================================================
+
+[user]
+  name  = <Ton Prénom Nom>          # Ton nom qui apparaît dans les commits
+  email = <ton@email.com>           # Ton email GitHub
+
+[core]
+  editor     = code --wait          # VS Code comme éditeur par défaut
+  autocrlf   = input                # Gère les fins de ligne (important sur Linux/Mac)
+  excludesfile = ~/.gitignore_global # Fichier d'exclusions global
+
+[color]
+  ui = auto                         # Colorer automatiquement les sorties Git
+
+[color "branch"]
+  current = yellow bold             # Branche actuelle en jaune gras
+  local   = green                   # Branches locales en vert
+  remote  = red                     # Branches distantes en rouge
+
+[color "diff"]
+  meta = yellow bold
+  frag = magenta bold
+  old  = red bold                   # Lignes supprimées en rouge
+  new  = green bold                 # Lignes ajoutées en vert
+
+[color "status"]
+  added     = green                 # Fichiers ajoutés en vert
+  changed   = yellow                # Fichiers modifiés en jaune
+  untracked = red                   # Fichiers non suivis en rouge
+
+[alias]
+  # Raccourcis Git pratiques
+  st     = status                   # git st = git status
+  co     = checkout                 # git co = git checkout
+  br     = branch                   # git br = git branch
+  ci     = commit                   # git ci = git commit
+  lg     = log --oneline --graph --decorate --all  # Historique visuel
+  last   = log -1 HEAD              # Voir le dernier commit
+  unstage = reset HEAD --           # Désindexer un fichier
+  undo   = reset --soft HEAD~1      # Annuler le dernier commit (garde les changements)
+
+[pull]
+  rebase = false                    # Utiliser merge lors d'un git pull
+
+[push]
+  default = current                 # Pousser vers la branche du même nom par défaut
+
+[init]
+  defaultBranch = main              # Utiliser "main" comme branche par défaut
